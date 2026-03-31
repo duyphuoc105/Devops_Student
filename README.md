@@ -61,3 +61,5 @@ Repo đã có sẵn lịch sử commit mẫu. Bạn vẫn nên:
 
 ## Development notes
 - Use Docker Compose to run all services.
+
+- [x] About page includes student info route.
