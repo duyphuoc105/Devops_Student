@@ -58,3 +58,6 @@ Repo đã có sẵn lịch sử commit mẫu. Bạn vẫn nên:
 - [ ] Push GitHub riêng
 - [ ] Push Docker Hub
 - [ ] Chụp ảnh minh chứng
+
+## Development notes
+- Use Docker Compose to run all services.
